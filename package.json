@@ -1,0 +1,28 @@
+{
+  "name": "jelly-ui",
+  "version": "1.1.0",
+  "description": "Jelly UI — a web-component component library with a gelatinous, physics-driven aesthetic.",
+  "type": "module",
+  "main": "./jelly.js",
+  "module": "./jelly.js",
+  "exports": {
+    ".": {
+      "import": "./jelly.js",
+      "default": "./jelly.js"
+    },
+    "./package.js": "./package.js"
+  },
+  "sideEffects": true,
+  "files": [
+    "jelly.js",
+    "package.js"
+  ],
+  "keywords": [
+    "web-components",
+    "custom-elements",
+    "ui-library",
+    "design-system",
+    "jelly"
+  ],
+  "license": "MIT"
+}
